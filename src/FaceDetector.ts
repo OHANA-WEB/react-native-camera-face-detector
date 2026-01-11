@@ -139,7 +139,7 @@ export interface FrameFaceDetectionOptions
   /**
    * Should handle auto scale (face bounds, contour and landmarks) and rotation on native side? 
    * This option should be disabled if you want to draw on frame using `Skia Frame Processor`.
-   * See [this](https://github.com/luicfrr/react-native-vision-camera-face-detector/issues/30#issuecomment-2058805546) and [this](https://github.com/luicfrr/react-native-vision-camera-face-detector/issues/35) for more details. 
+   * See [this](https://github.com/OHANA-WEB/react-native-camera-face-detector/issues/30#issuecomment-2058805546) and [this](https://github.com/OHANA-WEB/react-native-camera-face-detector/issues/35) for more details. 
    * 
    * @default false
    */

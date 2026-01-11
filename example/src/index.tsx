@@ -31,7 +31,7 @@ import {
   Landmarks,
   detectFaces,
   FrameFaceDetectionOptions
-} from 'react-native-vision-camera-face-detector'
+} from 'react-native-camera-face-detector'
 import {
   ClipOp,
   Skia,

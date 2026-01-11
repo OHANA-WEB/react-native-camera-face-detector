@@ -1,12 +1,12 @@
 ## 📚 Introduction
 
-`react-native-vision-camera-face-detector` is a React Native library that integrates with the Vision Camera module to provide face detection functionality. It allows you to easily detect faces in real-time using device's front/back camera. Also supports static image face detections (thanks to @XChikuX).
+`react-native-camera-face-detector` is a React Native library that integrates with the Vision Camera module to provide face detection functionality. It allows you to easily detect faces in real-time using device's front/back camera. Also supports static image face detections (thanks to @XChikuX).
 
 Is this package usefull to you?
 
-<a href="https://www.buymeacoffee.com/luicfrr" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" style="height: 60px !important;width: 217px !important;" ></a>
+<a href="https://www.buymeacoffee.com/OHANA-WEB" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" style="height: 60px !important;width: 217px !important;" ></a>
 
-Or give it a ⭐ on [GitHub](https://github.com/luicfrr/react-native-vision-camera-face-detector).
+Or give it a ⭐ on [GitHub](https://github.com/OHANA-WEB/react-native-camera-face-detector).
 
 ## 🏗️ Features
 
@@ -18,19 +18,15 @@ Or give it a ⭐ on [GitHub](https://github.com/luicfrr/react-native-vision-came
 ## 🧰 Installation
 
 ```bash
-yarn add react-native-vision-camera-face-detector
+yarn add react-native-camera-face-detector
 ```
 
 Then you need to add `react-native-worklets-core` plugin to `babel.config.js`. More details [here](https://react-native-vision-camera.com/docs/guides/frame-processors#react-native-worklets-core).
 
-## 🪲 Knowing Bugs
-
-There are open issues ([here](https://github.com/mrousavy/react-native-vision-camera/issues/3362), [here](https://github.com/mrousavy/react-native-vision-camera/issues/3034), and [here](https://github.com/mrousavy/react-native-vision-camera/issues/2951)) about a bug on Skia Frame Processor that may cause a Black Screen on some Android Devices.
-This bug can be easily fixed with [this trick](https://github.com/mrousavy/react-native-vision-camera/issues/3362#issuecomment-2624299305) but it makes Frame drawings to be in incorrect orientation.
 
 ## 💡 Usage
 
-Recommended way (see [Example App](https://github.com/luicfrr/react-native-vision-camera-face-detector/blob/main/example/src/index.tsx) for Skia usage):
+Recommended way (see [Example App](https://github.com/OHANA-WEB/react-native-camera-face-detector/blob/main/example/src/index.tsx) for Skia usage):
 ```jsx
 import { 
   StyleSheet, 
@@ -50,7 +46,7 @@ import {
   Face,
   Camera,
   FaceDetectionOptions
-} from 'react-native-vision-camera-face-detector'
+} from 'react-native-camera-face-detector'
 
 export default function App() {
   const faceDetectionOptions = useRef<FaceDetectionOptions>( {
@@ -115,7 +111,7 @@ import {
   Face,
   useFaceDetector,
   FaceDetectionOptions
-} from 'react-native-vision-camera-face-detector'
+} from 'react-native-camera-face-detector'
 import { Worklets } from 'react-native-worklets-core'
 
 export default function App() {
@@ -188,7 +184,7 @@ You should read `vision-camera` [docs](https://react-native-vision-camera.com/do
 
 ## 🖼️ Static Image Face Detection
 
-You can detect faces in static images without the camera (picking images from your gallery/files) or you can use it to detect faces in photos taken from camera (see [Example App](https://github.com/luicfrr/react-native-vision-camera-face-detector/blob/main/example/src/index.tsx)):
+You can detect faces in static images without the camera (picking images from your gallery/files) or you can use it to detect faces in photos taken from camera (see [Example App](https://github.com/OHANA-WEB/react-native-camera-face-detector/blob/main/example/src/index.tsx)):
 
 Supported image sources: 
 - Requirings (`require('path/to/file')`)
@@ -199,7 +195,7 @@ Supported image sources:
 import { 
   detectFaces,
   ImageFaceDetectionOptions
-} from 'react-native-vision-camera-face-detector'
+} from 'react-native-camera-face-detector'
 
 const detectionOptions: ImageFaceDetectionOptions = {
   // detection options
@@ -243,7 +239,7 @@ console.log({
 | Option  | Description | Default | Options |
 | ------------- | ------------- | ------------- | ------------- |
 | `cameraFacing` | Current active camera | `front` | `front`, `back` |
-| `autoMode` | Should handle auto scale (face bounds, contour and landmarks) and rotation on native side? If this option is disabled all detection results will be relative to frame coordinates, not to screen/preview. You shouldn't use this option if you want to draw on screen using `Skia Frame Processor`. See [this](https://github.com/luicfrr/react-native-vision-camera-face-detector/issues/30#issuecomment-2058805546) and [this](https://github.com/luicfrr/react-native-vision-camera-face-detector/issues/35) for more details. | `false` | `boolean` |
+| `autoMode` | Should handle auto scale (face bounds, contour and landmarks) and rotation on native side? If this option is disabled all detection results will be relative to frame coordinates, not to screen/preview. You shouldn't use this option if you want to draw on screen using `Skia Frame Processor`. See [this](https://github.com/OHANA-WEB/react-native-camera-face-detector/issues/30#issuecomment-2058805546) and [this](https://github.com/OHANA-WEB/react-native-camera-face-detector/issues/35) for more details. | `false` | `boolean` |
 | `windowWidth` | * Required if you want to use `autoMode`. You must handle your own logic to get screen sizes, with or without statusbar size, etc... | `1.0` | `number` |
 | `windowHeight` | * Required if you want to use `autoMode`. You must handle your own logic to get screen sizes, with or without statusbar size, etc... | `1.0` | `number` |
 
@@ -258,9 +254,9 @@ Here is a common issue when trying to use this package and how you can try to fi
 
 - `Regular javascript function cannot be shared. Try decorating the function with the 'worklet' keyword...`:
   - If you're using `react-native-reanimated` maybe you're missing [this](https://github.com/mrousavy/react-native-vision-camera/issues/1791#issuecomment-1892130378) step.
-- `Execution failed for task ':react-native-vision-camera-face-detector:compileDebugKotlin'...`:
-  - This error is probably related to gradle cache. Try [this](https://github.com/luicfrr/react-native-vision-camera-face-detector/issues/71#issuecomment-2186614831) sollution first.
-  - Also check [this](https://github.com/luicfrr/react-native-vision-camera-face-detector/issues/90#issuecomment-2358160166) comment.
+- `Execution failed for task ':react-native-camera-face-detector:compileDebugKotlin'...`:
+  - This error is probably related to gradle cache. Try [this](https://github.com/OHANA-WEB/react-native-camera-face-detector/issues/71#issuecomment-2186614831) sollution first.
+  - Also check [this](https://github.com/OHANA-WEB/react-native-camera-face-detector/issues/90#issuecomment-2358160166) comment.
 
 If you find other errors while using this package you're wellcome to open a new issue or create a PR with the fix.
 
@@ -291,4 +287,4 @@ Make sure to follow tested versions and your device is using the minimum O.S ver
 
 ## 📚 Author
 
-Made with ❤️ by [luicfrr](https://github.com/luicfrr)
+Made with ❤️ by [OHANA-WEB](https://github.com/OHANA-WEB)

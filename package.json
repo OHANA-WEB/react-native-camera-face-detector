@@ -1,5 +1,5 @@
 {
-  "name": "react-native-vision-camera-face-detector",
+  "name": "react-native-camera-face-detector",
   "version": "1.10.1",
   "description": "Frame Processor Plugin to detect faces using MLKit Vision Face Detector for React Native Vision Camera!",
   "main": "lib/commonjs/index",
@@ -37,14 +37,14 @@
   ],
   "repository": {
     "type": "git",
-    "url": "https://github.com/luicfrr/react-native-vision-camera-face-detector"
+    "url": "https://github.com/OHANA-WEB/react-native-camera-face-detector"
   },
-  "author": "luicfrr",
+  "author": "OHANA-WEB",
   "license": "MIT",
   "bugs": {
-    "url": "https://github.com/luicfrr/react-native-vision-camera-face-detector"
+    "url": "https://github.com/OHANA-WEB/react-native-camera-face-detector"
   },
-  "homepage": "https://github.com/luicfrr/react-native-vision-camera-face-detector",
+  "homepage": "https://github.com/OHANA-WEB/react-native-camera-face-detector",
   "publishConfig": {
     "registry": "https://registry.npmjs.org/"
   },
